@@ -6,7 +6,7 @@ namespace VectorEditor.Shapes
     [JsonPolymorphic(TypeDiscriminatorPropertyName = "$type")]
     [JsonDerivedType(typeof(RectangleShape), "rectangle")]
     [JsonDerivedType(typeof(EllipseShape), "ellipse")]
-    [JsonDerivedType(typeof(LineShape), "line")]
+    [JsonDerivedType(typeof(LineShape), "line")] 
     public abstract class Shape
     {
         public Point Position { get; set; }
@@ -26,7 +26,7 @@ namespace VectorEditor.Shapes
         public bool IsSelected { get; set; }
 
         public abstract void Draw(Graphics g);
-        public abstract bool Contains(Point p);
+        public abstract bool Contains(Point p); 
 
         public virtual void Move(int dx, int dy)
         {

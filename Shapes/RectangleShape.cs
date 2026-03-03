@@ -4,7 +4,7 @@ namespace VectorEditor.Shapes
 {
     public class RectangleShape : Shape
     {
-        public override void Draw(Graphics g)
+        public override void Draw(Graphics g) 
         {
             using var brush = new SolidBrush(FillColor);
             g.FillRectangle(brush, Position.X, Position.Y, Width, Height);
